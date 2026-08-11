@@ -1,0 +1,6 @@
+{
+    "host": "localhost",
+    "port": 3031,
+    "dbUrl": "mongodb://127.0.0.1:27017/covniaIo",
+    "secret": "chatingwithhumaniscool"
+}

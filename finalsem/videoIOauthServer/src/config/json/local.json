@@ -1,0 +1,10 @@
+{
+    "host": "localhost",
+    "port": 3001,
+    "dbUrl": "mongodb://127.0.0.1:27017/covniaIo",
+    "secret": "chating",
+    "licenseServerHost": "http://localhost:3031",
+    "notificationServerHost": "http://localhost:3032",
+    "verifiedEmail" : "support@video.com",
+    "authHost" : "http://localhost:3030"
+}

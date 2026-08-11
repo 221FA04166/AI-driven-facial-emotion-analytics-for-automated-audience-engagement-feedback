@@ -1,0 +1,11 @@
+{
+    "host": "localhost",
+    "port": 3034,
+    "dbUrl": "mongodb://127.0.0.1:27017/covniaIo",
+    "secret": "chatingwithhumaniscool",
+    "licenseServerHost": "http://localhost:3031",
+    "notificationServerHost": "http://localhost:3032",
+    "verifiedEmail" : "support@video.com",
+    "covniaIoServer" : "http://localhost:3001",
+    "localAngularUrl" : "http://localhost:4200"
+}

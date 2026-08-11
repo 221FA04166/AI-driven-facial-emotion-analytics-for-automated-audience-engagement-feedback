@@ -1,0 +1,245 @@
+<div id="body_text">
+  <div class="body1" >
+    <div  class="join_form">
+    </div>
+    <div class="accept_form">
+  
+    </div>
+    <div class="request_w"></div>
+    <div class="whiteboard_decline"></div>
+  <div id="call_endd"></div>
+  <div id="thanks"></div>
+  <div class="full_video_page">
+      <div class="fixed_menu_div1" id="fixed_menu_div1">
+        <div class="fixed_menu_div">
+  <div class="d-flex">
+    <img src="/assets/arrow_back.svg" alt="back_arrow" class="arrow_back" data-toggle="modal"  data-target="#exampleModalCenter1">
+    <!-- <i class="fa fa-arrow-left arrow_back" aria-hidden="true" data-toggle="modal"  data-target="#exampleModalCenter1"></i> -->
+    <div class="hello_message">Hello,</div>
+    <div class="box">
+      <h6 class="localVideoName text" id="name1"></h6>
+      <p class="edit"></p>
+      <p class="save" id="save" (click)='save()'>save</p>
+      <p class="mark_icon">!</p>
+    </div>
+   
+  </div>
+  <canvas id="canvas" width="25" height="100"></canvas><br>
+  <div class="all_user_icons">
+   <div class="date_sec">
+     <div class="date" id="printDay"></div>
+    <div class="date" id="printDate"></div>
+    <div class="date" id="output"></div>
+    <div class="user"><div id="users"></div></div>
+  </div>
+  <div class="time_sec">
+    <span class="time"></span>
+  
+  </div>
+  <!-- <p onclick="customAlert.alert('This is a custom alert without heading.')">hi</p> -->
+  <!-- <div class="icons icons1 web_icons" >
+  <div class="transparent_div">
+    <div (click)="annotation()" class="anno" style="cursor: pointer;">
+      <img src="/assets/anno_off.svg">
+      <span>Annotation</span>
+    </div>
+   </div>
+  </div> -->
+  <!-- <div class="icons icons1 web_icons a_b" >
+  <div id="transparent_b">
+  <img src="/assets/anno_img.svg" alt="annotation">
+  </div>
+  </div> -->
+  <div class="icons icons1 web_icons" >
+    <button id="a_img" (click)='mute(this)'>
+      <img src="/assets/audio_on.png" class="grow" alt="audio"  width="40px">
+      <p>Audio</p>
+    </button>
+    </div>
+    
+    <div class="icons icons1 web_icons" >
+      <button id="v_img" (click)='pause(this)'>
+      <img src="/assets/video_on.png"  class="grow_v video_pointer" alt="video" >
+      <p>Video</p>
+    </button>
+    </div>
+    <div class="end_button_fixed icons icons1" data-toggle="modal"  data-target="#exampleModalCenter"
+    >
+    <div class="text-center">
+     <img src="/assets/end_icon.svg" class="grow" alt="end"> <p>End Call</p>
+    </div>
+  </div>
+  
+  <div class="stop_button icons icons1">
+    <div class="text-center">
+      <img src="/assets/stop_img.svg" class="grow" alt="stop" id="stopShare">
+      <p>Stop Sharing</p>
+    </div>
+  </div>
+  
+  <!-- dropdown user icons -->
+  <div class="dropdown icons menu">
+    <button class="dropdown-toggle icons1" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+      <img src="/assets/menu_icon.svg" class="grow" alt="menu">
+    <p class="mob_menu_text">Menu</p>
+    </button>
+    <div class="dropdown_menu">
+    <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+      <div class="user_icons">
+       
+        <div  onclick="" class="full_screen full_screen_head" height="20">
+          <img src="/assets/fullscreen.svg" id="full_screen_icon" >
+          <span class="full_screen_text span1">Fullscreen</span>
+        </div>
+        <div>
+          <button disabled (click)='startCapture()' class="sharing screen_share">
+            <img src="/assets/share_off.svg" alt="capture" >
+          <span class="span1 screen_Pointer">Screen Share </span>
+          </button>
+        </div>
+        <div>
+          <button id="stopShare1" class="stop_share">
+            <img src="/assets/share_off.svg" alt="capture" >
+          <span class="">Stop Screenshare</span>
+          </button>
+        </div>
+
+      </div>
+  
+    </div>
+    </div>
+  </div>
+  </div>
+        </div>
+    </div>
+      <div class="videos_display" id="exampleImage">
+   <div class="main_remote">
+     <!-- remote vide display -->
+   <div class="remoteVideos" >
+  </div>
+  <div class="video_off_name"></div>
+  <!-- local video display -->
+   
+   <div class="dragX local_audio" >
+    <video class="localVideo"  playsinline autoplay [muted] = true>
+    </video>
+    <audio class="localAudio"></audio>
+    <div class="localVideoTemp localVideoTemp1">
+    </div>
+  </div>
+  <div class="local_image"></div>
+    <h6 class="localVideoName"></h6>
+    <div class="btn_minimize">
+  
+    </div>
+    <!-- all icons div -->
+   </div>
+  
+      </div>
+     
+        <!-- end call button -->
+        <div class="end_button text-center">
+          <img src="/assets/end_icon.svg" alt="end" class="grow" data-toggle="modal" data-target="#exampleModalCenter">
+          <p>End Call</p>
+        </div>
+  <!-- mobile view -->
+  <div class="mobile-fixed-div">
+  <div class="mobile-icons">
+    <div class="icons icons1 mob_icons" >
+    <button id="a_img" (click)='mute(this)'>
+      <img src="/assets/audio_on.png" class="grow" alt="audio"  width="40px">
+      <p>Audio</p>
+    </button>
+    </div>
+    
+    <div class="icons icons1 mob_icons" >
+      <button id="v_img" (click)='pause(this)'>
+      <img src="/assets/video_on.png"  class="grow_v video_pointer" alt="video" >
+      <p>Video</p>
+    </button>
+    </div>
+  <div class="mob_icons">
+    <img src="/assets/end_icon.svg" alt="end" class="grow" data-toggle="modal" data-target="#exampleModalCenter">
+    <p>End Call</p>
+  </div>
+  </div>
+  </div>
+  
+     <!-- inviting people -->
+     <!-- <div class="invite">
+      <div class="invite_sec">
+        <img src="/assets/close.svg" class="invite_close">
+   <h5>+Invite People</h5>
+   <div class="add-body">
+     <img src="/assets/link.svg" alt="copy">
+    <p id="copy_link"></p>
+     
+   </div>
+   <p>Share link and Invite People</p>
+   <div class="right-copy-btn">Copy Link</div>
+   <div class="add-temp">
+     Link copied sucessfully!
+   </div>
+      </div>
+    </div> -->
+      <!-- invite end -->
+  
+      </div>
+      
+   
+         
+         <div class="video_end">
+          <div class="left_call_text"></div>
+          <div class="text_left"></div>
+        </div>
+    
+   
+         </div>
+  </div>
+         <div class="menu_div">
+          <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true" >
+            <div class="modal-dialog modal-dialog-centered" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                  <img src="/assets/close.svg">
+                  </button>
+                </div>
+                <div class="modal-body">
+                 <h6>Are you sure you want to end the call ?</h6>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="no_button" data-dismiss="modal">No</button>
+                  <button type="button" class="yes_button stop" (click)="hangup()">Yes</button>
+                </div>
+              </div>
+            </div>
+            </div>
+            </div>
+  
+            <!-- back button -->
+    <div class="menu_div menu_div1">
+  
+      <div class="modal fade" id="exampleModalCenter1" tabindex="-1" role="dialog"
+        aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+          <div class="modal-content">
+            <div class="modal-header">
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <img src="/assets/close.svg">
+              </button>
+            </div>
+            <div class="modal-body">
+              <h6>Are you sure you want to end the call ?</h6>
+             
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="no_button" data-dismiss="modal">No</button>
+             
+             <button type="button" class="yes_button stop" (click)="back_end()">Yes</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   
